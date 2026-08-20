@@ -555,7 +555,7 @@
       game.state = 'PLAYING';
       startTimer();
       audio.startBGM();
-      logMessage('戰鬥開始！何宥勳 率先發動攻擊。', 'text-cyan-400 font-bold');
+      logMessage('戰鬥開始！大英雄 率先發動攻擊。', 'text-cyan-400 font-bold');
       updateUI();
     }
 
@@ -579,7 +579,7 @@
       resetGameStats();
       game.state = 'PLAYING';
       startTimer();
-      logMessage('戰鬥重新開始！何宥勳 率先發動攻擊。', 'text-cyan-400 font-bold');
+      logMessage('戰鬥重新開始！大英雄 率先發動攻擊。', 'text-cyan-400 font-bold');
       updateUI();
     }
 
@@ -734,7 +734,7 @@
       audio.sfxHit();
       showFloatingText(`-${rawDamage}`, 'boss-sprite-container', '#ff0055');
 
-      logMessage(`深海巨鯊發動「${skill.name}」！何宥勳受到 ${rawDamage} 傷害。`, 'text-rose-400');
+      logMessage(`深海巨鯊發動「${skill.name}」！大英雄受到 ${rawDamage} 傷害。`, 'text-rose-400');
 
       if (game.player.hp <= 0) {
         updateUI();
