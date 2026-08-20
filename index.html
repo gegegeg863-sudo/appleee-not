@@ -154,14 +154,14 @@
           <!-- Avatar -->
           <div class="relative flex-shrink-0">
             <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full border-2 border-cyan-400 p-0.5 overflow-hidden bg-slate-900 shadow-glow-blue flex items-center justify-center">
-              <img src="hero.jpg" alt="何宥勳" class="w-full h-full object-cover rounded-full" onerror="this.onerror=null; this.src='https://placehold.co/100x100/0b132b/00f3ff?text=Hero';">
+              <img src="hero.jpg" alt="大英雄" class="w-full h-full object-cover rounded-full" onerror="this.onerror=null; this.src='https://placehold.co/100x100/0b132b/00f3ff?text=Hero';">
             </div>
           </div>
 
           <!-- Player Details & HP/MP Bars -->
           <div class="flex-1 min-w-0">
             <div class="flex items-center justify-between mb-0.5">
-              <span class="font-bold text-xs sm:text-sm text-cyan-200 truncate">何宥勳</span>
+              <span class="font-bold text-xs sm:text-sm text-cyan-200 truncate">大英雄</span>
               <i id="buff-shield" class="fas fa-shield-halved text-cyan-400 opacity-30 text-xs" title="護盾"></i>
             </div>
 
@@ -691,12 +691,12 @@
         game.boss.hp = Math.max(0, game.boss.hp - damage);
         showFloatingText(damage, 'boss-sprite-container', '#ff0055');
         triggerFX('slash');
-        logMessage(`何宥勳使出「${skillName}」，造成 ${damage} 傷害。`, 'text-cyan-300');
+        logMessage(`大英雄使出「${skillName}」，造成 ${damage} 傷害。`, 'text-cyan-300');
       } else if (healAmount > 0) {
         showFloatingText(`+${healAmount}`, 'boss-sprite-container', '#00ff88');
-        logMessage(`何宥勳啟動「HP回復」，恢復 ${healAmount} HP。剩餘次數：${game.player.healUsesLeft}`, 'text-emerald-400 font-bold');
+        logMessage(`大英雄啟動「HP回復」，恢復 ${healAmount} HP。剩餘次數：${game.player.healUsesLeft}`, 'text-emerald-400 font-bold');
       } else if (skillType === 'shield') {
-        logMessage(`何宥勳展開「能量護盾」！獲得 50% 傷害減免 (2回合)。`, 'text-cyan-400');
+        logMessage(`大英雄展開「能量護盾」！獲得 50% 傷害減免 (2回合)。`, 'text-cyan-400');
       }
 
       updateUI();
